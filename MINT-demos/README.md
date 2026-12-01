@@ -1,0 +1,1 @@
+Here are notebooks dedicated to using and extending MINT's functionality to the RCS1 lattice. Copy these to your MINT/MINT\_examples directory and make sure that the path to the RCS lattice/txt file is specified correctly.
